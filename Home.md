@@ -15,9 +15,7 @@
     *   [SNMP version 3 requests](SNMP-v3-requests)
     *   [SNMP version 3 notifications (traps and informs)](SNMP-v3-notifications)
     *   [SNMP Standards RFC Documents](SNMP-Standards-RFC-Documents)
-
-*   [SNMP Variable Types](SNMP-Variable-Types)
-
+    *   [SNMP Variable Types](SNMP-Variable-Types)
     *   [Working with Object Identifiers](Working-with-Object-Identifiers)
     *   [Working with Octet Strings](Working-with-Octet-Strings)
     *   [Working with numeric data types (Counter32, Counter64, Gauge32 and TimeTicks)](Working-with-numeric-data-types)
