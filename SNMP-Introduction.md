@@ -1,6 +1,4 @@
 
-[Source](http://www.snmpsharpnet.com/?page_id=30 "Permalink to Simple Network Management Protocol Introduction")
-
 # Simple Network Management Protocol Introduction
 
 ## General Information
