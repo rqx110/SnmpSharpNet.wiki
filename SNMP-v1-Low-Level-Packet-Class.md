@@ -1,7 +1,7 @@
 
 # SNMP Version 1 Low Level Packet Class
 
-If you are using [SnmpSharpNet][1] library to build advanced manager (or agent) functionality, you will need to use low level functions to craft individual packets. Low level access to the SNMP packets can be archived through version specific classes derived from SnmpPacket base class.
+If you are using SnmpSharpNet library to build advanced manager (or agent) functionality, you will need to use low level functions to craft individual packets. Low level access to the SNMP packets can be archived through version specific classes derived from SnmpPacket base class.
 
 To manipulate SNMP version 1 packet, you will need to use **SnmpV1Packet** class.
 
@@ -82,7 +82,4 @@ or you can choose to reuse the class you created to send the request:
 From this point, data is available to you in the usable format. You should compare the SNMP community name and request id to confirm they match your request and then process the information returned by the agent.
 
 Both SnmpV1Packet encode and decode methods will throw Exceptions if an error is encountered. Please check library documentation for details of Exceptions that can be thrown.
-
-[1]: http://www.snmpsharpnet.com/
-
   

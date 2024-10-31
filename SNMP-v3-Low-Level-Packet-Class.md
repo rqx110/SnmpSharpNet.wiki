@@ -11,9 +11,9 @@ Security features include:
 * Message authentication
 * Message privacy or encryption
 
-Additional to the above security features, additional security functionality is available, for example VACL, which are not covered in this document but are supported by the [SnmpSharpNet][1] library.
+Additional to the above security features, additional security functionality is available, for example VACL, which are not covered in this document but are supported by the SnmpSharpNet library.
 
-This document assumes that you are familiar with concepts outlined in the [SNMP Version 3 Concepts][2] page and is focused on manager application development.
+This document assumes that you are familiar with concepts outlined in the [SNMP Version 3 Concepts][1] page and is focused on manager application development.
 
 The information you are going to need for every SNMP version 3 request, regardless of the security model used, is:
 
@@ -201,5 +201,4 @@ When preparing requests, you have to make sure that security name, authenticatio
 
 Available AuthenticationDigests are MD5 and SHA1 and PrivacyProtocols are DES, TripleDES, AES-128, AES-192 and AES-256. Any combination of authentication digests and privacy protocols can be configured.
 
-[1]: http://www.snmpsharpnet.com/
-[2]: SNMP-v3-Concepts.md "SNMP Version 3 Concepts"
+[1]: SNMP-v3-Concepts.md "SNMP Version 3 Concepts"
