@@ -1,8 +1,5 @@
 # SnmpSharpNet Document
 
-*   [Feature Support](http://www.snmpsharpnet.com/?page_id=15)
-*   [License](http://www.snmpsharpnet.com/?page_id=17)
-*   [Change Log](http://www.snmpsharpnet.com/?page_id=13)
 *   Protocol information
 
     *   [Simple Network Management Protocol Introduction](SNMP-Introduction)
