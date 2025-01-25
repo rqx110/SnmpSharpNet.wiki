@@ -2,21 +2,23 @@
 
 Apparently not everybody is as interested in the background workings of the SNMP protocol as I am. For this reason I have created a very simple to use utility class that will allow you to make requests and collect replies without worrying too much about how it's all done.
 
-For that reason I have created SimpleSnmp class. It makes common SNMP version 1 and 2c operations simple. Version 3 is not included because there is a security aspect that, if simplified too much, will no longer be secure.
+For that reason I have created SimpleSnmp class. It makes common SNMP version 1, 2c and 3 operations simple.
 
 To dive straight in, here is a SNMP-Get request example:
 
     string host = "localhost";
     string community = "public";
     SimpleSnmp snmp = new SimpleSnmp(host, community);
-     
+    // or create SimpleSnmp object with SNMP version 3
+    // SimpleSnmp snmp = new SimpleSnmp(host, "usr-sha512-des", AuthenticationDigests.SHA512, "authkey1", PrivacyProtocols.DES, "privkey1", "");
+    
     if (!snmp.Valid)
     {
     	Console.WriteLine("SNMP agent host name/ip address is invalid.");
     	return;
     }
-    Dictionary result = snmp.Get(SnmpVersion.Ver1, 
-                                              new string[] { ".1.3.6.1.2.1.1.1.0"} );
+    Dictionary result = snmp.Get(SnmpVersion.Ver1, // SnmpVersion.Ver2 or SnmpVersion.Ver3
+                                 new string[] { ".1.3.6.1.2.1.1.1.0"} );
     if (result == null)
     {
     	Console.WriteLine("No results received.");
